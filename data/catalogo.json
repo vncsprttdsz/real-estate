@@ -1019,7 +1019,7 @@
   "rounds": null,
   "source": "quintoandar",
   "title": "Apartamento em Itaim Bibi",
-  "total_monthly": 10551.0,
+  "total_monthly": 10322.0,
   "url": "https://www.quintoandar.com.br/imovel/893619289"
  },
  "quintoandar:aluguel:893632332": {
@@ -11081,7 +11081,7 @@
   "occupied": null,
   "parking": 1,
   "pool": null,
-  "price": 1400000.0,
+  "price": 1500000.0,
   "rounds": null,
   "source": "quintoandar",
   "title": "Apartamento em Itaim Bibi",
@@ -53078,22 +53078,6 @@
   "total_monthly": null,
   "url": "https://www.vivareal.com.br/imovel/apartamento-3-quartos-moema-zona-sul-sao-paulo-com-garagem-175m2-venda-RS4100000-id-2919700986/"
  },
- "vivareal:venda:2919743576": {
-  "address": "Rua Domingos Leme 758",
-  "area": 324.0,
-  "bedrooms": 3,
-  "business": "venda",
-  "condo": 6500.0,
-  "extra": "",
-  "id": "2919743576",
-  "neighborhood": "Vila Nova Conceição",
-  "parking": 3,
-  "price": 7990000.0,
-  "source": "vivareal",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.vivareal.com.br/imovel/cobertura-3-quartos-vila-nova-conceicao-zona-sul-sao-paulo-com-garagem-324m2-venda-RS7990000-id-2919743576/"
- },
  "vivareal:venda:2919761176": {
   "address": "Rua Inhambú 1233",
   "air_conditioning": null,
@@ -53196,22 +53180,6 @@
   "title": "",
   "total_monthly": null,
   "url": "https://www.vivareal.com.br/imovel/apartamento-3-quartos-vila-nova-conceicao-zona-sul-sao-paulo-com-garagem-291m2-venda-RS12719200-id-2919820127/"
- },
- "vivareal:venda:2919820128": {
-  "address": "Avenida Hélio Pellegrino",
-  "area": 291.0,
-  "bedrooms": 3,
-  "business": "venda",
-  "condo": 1.0,
-  "extra": "",
-  "id": "2919820128",
-  "neighborhood": "Vila Nova Conceição",
-  "parking": 4,
-  "price": 11864700.0,
-  "source": "vivareal",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.vivareal.com.br/imovel/apartamento-3-quartos-vila-nova-conceicao-zona-sul-sao-paulo-com-garagem-291m2-venda-RS11864700-id-2919820128/"
  },
  "vivareal:venda:2919824782": {
   "address": "Avenida Hélio Pellegrino",
@@ -53471,22 +53439,6 @@
   "title": "",
   "total_monthly": null,
   "url": "https://www.vivareal.com.br/imovel/apartamento-2-quartos-vila-uberabinha-zona-sul-sao-paulo-com-garagem-163m2-venda-RS4479400-id-2920105315/"
- },
- "vivareal:venda:2920105317": {
-  "address": "Rua Dina 76",
-  "area": 162.0,
-  "bedrooms": 3,
-  "business": "venda",
-  "condo": 2760.0,
-  "extra": "",
-  "id": "2920105317",
-  "neighborhood": "Vila Nova Conceição",
-  "parking": 2,
-  "price": 6414080.0,
-  "source": "vivareal",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.vivareal.com.br/imovel/apartamento-3-quartos-vila-nova-conceicao-zona-sul-sao-paulo-com-garagem-162m2-venda-RS6414080-id-2920105317/"
  },
  "vivareal:venda:2920114274": {
   "address": "Rua Inhambú 1233",
@@ -82553,7 +82505,7 @@
   "free_view": null,
   "geo_approx": true,
   "id": "2864050538",
-  "lat": -23.595,
+  "lat": -23.594,
   "lon": -46.67,
   "neighborhood": "Vila Nova Conceição",
   "occupied": null,
@@ -92176,22 +92128,6 @@
   "total_monthly": 17500.0,
   "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-4-quartos-com-piscina-vila-uberabinha-zona-sul-sao-paulo-sp-149m2-id-2910738620/"
  },
- "zap:aluguel:2910823398": {
-  "address": "Rua Doutor Guilherme Bannitz 55",
-  "area": 162.0,
-  "bedrooms": 3,
-  "business": "aluguel",
-  "condo": 4000.0,
-  "extra": "",
-  "id": "2910823398",
-  "neighborhood": "Itaim Bibi",
-  "parking": 0,
-  "price": 20000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": 24000.0,
-  "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-3-quartos-com-piscina-vila-nova-conceicao-zona-sul-sao-paulo-sp-162m2-id-2910823398/"
- },
  "zap:aluguel:2910829836": {
   "address": "Rua Inhambú 917",
   "air_conditioning": true,
@@ -93841,22 +93777,6 @@
   "total_monthly": 19114.0,
   "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-2-quartos-mobiliado-vila-nova-conceicao-zona-sul-sao-paulo-sp-109m2-id-2912573516/"
  },
- "zap:aluguel:2912596015": {
-  "address": "Rua Dina",
-  "area": 167.0,
-  "bedrooms": 3,
-  "business": "aluguel",
-  "condo": 4300.0,
-  "extra": "",
-  "id": "2912596015",
-  "neighborhood": "Vila Nova Conceição",
-  "parking": 2,
-  "price": 27500.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": 31800.0,
-  "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-3-quartos-com-piscina-vila-nova-conceicao-zona-sul-sao-paulo-sp-167m2-id-2912596015/"
- },
  "zap:aluguel:2912608644": {
   "address": "Avenida Brigadeiro Faria Lima",
   "air_conditioning": true,
@@ -94071,22 +93991,6 @@
   "title": "",
   "total_monthly": 121863.0,
   "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-6-quartos-mobiliado-vila-nova-conceicao-zona-sul-sao-paulo-sp-630m2-id-2912833715/"
- },
- "zap:aluguel:2912847992": {
-  "address": "",
-  "area": 190.0,
-  "bedrooms": 3,
-  "business": "aluguel",
-  "condo": 4600.0,
-  "extra": "",
-  "id": "2912847992",
-  "neighborhood": "Vila Nova Conceição",
-  "parking": 3,
-  "price": 23000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": 27600.0,
-  "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-3-quartos-com-piscina-vila-nova-conceicao-zona-sul-sao-paulo-sp-190m2-id-2912847992/"
  },
  "zap:aluguel:2912866953": {
   "address": "Rua Monte Aprazível 205",
@@ -113802,22 +113706,6 @@
   "total_monthly": 37865.0,
   "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-3-quartos-com-piscina-vila-nova-conceicao-zona-sul-sao-paulo-sp-168m2-id-2919828786/"
  },
- "zap:aluguel:2919833470": {
-  "address": "Rua Japão",
-  "area": 136.0,
-  "bedrooms": 3,
-  "business": "aluguel",
-  "condo": 2377.0,
-  "extra": "",
-  "id": "2919833470",
-  "neighborhood": "Itaim Bibi",
-  "parking": 1,
-  "price": 8700.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": 11077.0,
-  "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-3-quartos-com-academia-itaim-bibi-zona-sul-sao-paulo-sp-136m2-id-2919833470/"
- },
  "zap:aluguel:2919857857": {
   "address": "Rua Iguatemi 64",
   "air_conditioning": true,
@@ -113940,22 +113828,6 @@
   "title": "",
   "total_monthly": 11652.0,
   "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-3-quartos-com-ar-condicionado-itaim-bibi-zona-sul-sao-paulo-sp-108m2-id-2919872465/"
- },
- "zap:aluguel:2919880291": {
-  "address": "Rua Marcos Lopes 272",
-  "area": 154.0,
-  "bedrooms": 2,
-  "business": "aluguel",
-  "condo": 3200.0,
-  "extra": "",
-  "id": "2919880291",
-  "neighborhood": "Vila Nova Conceição",
-  "parking": 2,
-  "price": 22000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": 25200.0,
-  "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-2-quartos-com-piscina-vila-nova-conceicao-zona-sul-sao-paulo-sp-154m2-id-2919880291/"
  },
  "zap:aluguel:2919881162": {
   "address": "Rua Leopoldo Couto Magalhães Júnior",
@@ -115040,22 +114912,6 @@
   "title": "",
   "total_monthly": 24800.0,
   "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-3-quartos-mobiliado-itaim-bibi-zona-sul-sao-paulo-sp-156m2-id-2919997730/"
- },
- "zap:aluguel:2919998087": {
-  "address": "Rua Jacurici",
-  "area": 103.0,
-  "bedrooms": 2,
-  "business": "aluguel",
-  "condo": 1834.0,
-  "extra": "",
-  "id": "2919998087",
-  "neighborhood": "Itaim Bibi",
-  "parking": 0,
-  "price": 7800.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": 9634.0,
-  "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-2-quartos-itaim-bibi-zona-sul-sao-paulo-sp-103m2-id-2919998087/"
  },
  "zap:aluguel:2919999635": {
   "address": "Rua Iguatemi 64",
@@ -118210,7 +118066,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": 13000.0,
-  "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-1-quarto-com-salao-de-festas-vila-nova-conceicao-zona-sul-sao-paulo-sp-104m2-id-2920387802/"
+  "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-1-quarto-com-armario-de-cozinha-vila-nova-conceicao-zona-sul-sao-paulo-sp-104m2-id-2920387802/"
  },
  "zap:aluguel:2920387803": {
   "address": "Rua Luís Dias 99",
@@ -118386,7 +118242,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": 28030.0,
-  "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-3-quartos-com-varanda-gourmet-vila-nova-conceicao-zona-sul-sao-paulo-sp-154m2-id-2920389559/"
+  "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-3-quartos-com-varanda-vila-nova-conceicao-zona-sul-sao-paulo-sp-154m2-id-2920389559/"
  },
  "zap:aluguel:2920389943": {
   "address": "Avenida Horácio Lafer 182",
@@ -119006,7 +118862,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": 15200.0,
-  "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-3-quartos-com-armario-de-cozinha-vila-nova-conceicao-zona-sul-sao-paulo-sp-128m2-id-2920391434/"
+  "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-3-quartos-vila-nova-conceicao-zona-sul-sao-paulo-sp-128m2-id-2920391434/"
  },
  "zap:aluguel:2920405978": {
   "address": "Avenida Horácio Lafer 172",
@@ -143554,8 +143410,8 @@
   "free_view": null,
   "geo_approx": true,
   "id": "2921481586",
-  "lat": -23.58,
-  "lon": -46.68,
+  "lat": -23.581,
+  "lon": -46.679,
   "neighborhood": "Jardim Europa",
   "occupied": null,
   "parking": 4,
@@ -199970,8 +199826,8 @@
   "free_view": null,
   "geo_approx": true,
   "id": "2924511820",
-  "lat": -23.580155,
-  "lon": -46.673777,
+  "lat": -23.580471,
+  "lon": -46.674344,
   "neighborhood": "Itaim Bibi",
   "occupied": null,
   "parking": 1,
@@ -199981,7 +199837,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": 12452.0,
-  "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-160m2-id-2924511820/"
+  "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-3-quartos-com-ar-condicionado-itaim-bibi-zona-sul-sao-paulo-sp-160m2-id-2924511820/"
  },
  "zap:aluguel:2924517798": {
   "address": "Rua Urimonduba 130",
@@ -200028,7 +199884,7 @@
   "free_view": null,
   "geo_approx": true,
   "id": "2924522754",
-  "lat": -23.579,
+  "lat": -23.578,
   "lon": -46.674,
   "neighborhood": "Itaim Bibi",
   "occupied": null,
@@ -204449,6 +204305,35 @@
   "total_monthly": 13200.0,
   "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-105m2-id-2924947799/"
  },
+ "zap:aluguel:2924976014": {
+  "address": "Rua Ministro Jesuíno Cardoso 148",
+  "air_conditioning": null,
+  "appraisal": null,
+  "area": 140.0,
+  "auction_kind": null,
+  "bbq": null,
+  "bedrooms": 1,
+  "business": "aluguel",
+  "condo": 2175.0,
+  "extra": "",
+  "financing": null,
+  "floor": null,
+  "free_view": null,
+  "geo_approx": false,
+  "id": "2924976014",
+  "lat": -23.591748,
+  "lon": -46.679257,
+  "neighborhood": "Vila Nova Conceição",
+  "occupied": null,
+  "parking": 2,
+  "pool": null,
+  "price": 14000.0,
+  "rounds": null,
+  "source": "zap",
+  "title": "",
+  "total_monthly": 16175.0,
+  "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-1-quarto-com-spa-com-hidromassagem-vila-nova-conceicao-zona-sul-sao-paulo-sp-140m2-id-2924976014/"
+ },
  "zap:venda:2509716299": {
   "address": "Rua Fernandes de Abreu 70",
   "air_conditioning": true,
@@ -208581,7 +208466,7 @@
   "geo_approx": true,
   "id": "2796346522",
   "lat": -23.588,
-  "lon": -46.685,
+  "lon": -46.686,
   "neighborhood": "Itaim Bibi",
   "occupied": null,
   "parking": 4,
@@ -268596,54 +268481,6 @@
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-piscina-itaim-bibi-zona-sul-sao-paulo-sp-201m2-id-2916420729/"
  },
- "zap:venda:2916421227": {
-  "address": "Rua Professor Filadelfo Azevedo 687",
-  "area": 420.0,
-  "bedrooms": 4,
-  "business": "venda",
-  "condo": 7485.0,
-  "extra": "",
-  "id": "2916421227",
-  "neighborhood": "Vila Nova Conceição",
-  "parking": 5,
-  "price": 18000000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-cobertura-4-quartos-com-piscina-vila-nova-conceicao-zona-sul-sao-paulo-sp-420m2-id-2916421227/"
- },
- "zap:venda:2916421228": {
-  "address": "Rua Bastos Pereira 55",
-  "area": 175.0,
-  "bedrooms": 3,
-  "business": "venda",
-  "condo": 2900.0,
-  "extra": "",
-  "id": "2916421228",
-  "neighborhood": "Vila Nova Conceição",
-  "parking": 3,
-  "price": 6780000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-piscina-vila-nova-conceicao-zona-sul-sao-paulo-sp-175m2-id-2916421228/"
- },
- "zap:venda:2916423761": {
-  "address": "Rua Doutor Eduardo de Souza Aranha 255",
-  "area": 280.0,
-  "bedrooms": 4,
-  "business": "venda",
-  "condo": 5900.0,
-  "extra": "",
-  "id": "2916423761",
-  "neighborhood": "Vila Nova Conceição",
-  "parking": 4,
-  "price": 9800000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-4-quartos-com-interfone-vila-nova-conceicao-zona-sul-sao-paulo-sp-280m2-id-2916423761/"
- },
  "zap:venda:2916424615": {
   "address": "Rua Manuel Guedes 475",
   "air_conditioning": null,
@@ -268702,38 +268539,6 @@
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-piscina-vila-uberabinha-zona-sul-sao-paulo-sp-124m2-id-2916424719/"
  },
- "zap:venda:2916425937": {
-  "address": "Avenida Hélio Pellegrino 379",
-  "area": 110.0,
-  "bedrooms": 3,
-  "business": "venda",
-  "condo": 1808.0,
-  "extra": "",
-  "id": "2916425937",
-  "neighborhood": "Vila Nova Conceição",
-  "parking": 1,
-  "price": 1699000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-interfone-moema-zona-sul-sao-paulo-sp-110m2-id-2916425937/"
- },
- "zap:venda:2916426244": {
-  "address": "Rua João Lourenço 779",
-  "area": 252.0,
-  "bedrooms": 4,
-  "business": "venda",
-  "condo": 6800.0,
-  "extra": "",
-  "id": "2916426244",
-  "neighborhood": "Vila Nova Conceição",
-  "parking": 4,
-  "price": 9105000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-4-quartos-com-deposito-privativo-vila-nova-conceicao-zona-sul-sao-paulo-sp-252m2-id-2916426244/"
- },
  "zap:venda:2916426348": {
   "address": "Praça Buritama 48",
   "air_conditioning": null,
@@ -268763,38 +268568,6 @@
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-elevador-jardim-europa-zona-oeste-sao-paulo-sp-145m2-id-2916426348/"
  },
- "zap:venda:2916427356": {
-  "address": "Rua Visconde da Luz 60",
-  "area": 156.0,
-  "bedrooms": 4,
-  "business": "venda",
-  "condo": 2800.0,
-  "extra": "",
-  "id": "2916427356",
-  "neighborhood": "Vila Nova Conceição",
-  "parking": 2,
-  "price": 1955000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-4-quartos-com-piscina-vila-nova-conceicao-zona-sul-sao-paulo-sp-156m2-id-2916427356/"
- },
- "zap:venda:2916427652": {
-  "address": "Rua Jacques Félix 96",
-  "area": 115.0,
-  "bedrooms": 2,
-  "business": "venda",
-  "condo": 1745.0,
-  "extra": "",
-  "id": "2916427652",
-  "neighborhood": "Vila Nova Conceição",
-  "parking": 2,
-  "price": 2350000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-piscina-vila-nova-conceicao-zona-sul-sao-paulo-sp-115m2-id-2916427652/"
- },
  "zap:venda:2916432354": {
   "address": "Rua Tuim 484",
   "air_conditioning": true,
@@ -268823,22 +268596,6 @@
   "title": "",
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-4-quartos-com-piscina-moema-zona-sul-sao-paulo-sp-156m2-id-2916432354/"
- },
- "zap:venda:2916442120": {
-  "address": "Avenida Santo Amaro 1545",
-  "area": 172.0,
-  "bedrooms": 2,
-  "business": "venda",
-  "condo": 3544.0,
-  "extra": "",
-  "id": "2916442120",
-  "neighborhood": "Vila Nova Conceição",
-  "parking": 3,
-  "price": 8500000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-piscina-itaim-bibi-zona-sul-sao-paulo-sp-172m2-id-2916442120/"
  },
  "zap:venda:2916488477": {
   "address": "Rua Periquito 50",
@@ -268897,22 +268654,6 @@
   "title": "",
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-mobiliado-itaim-bibi-zona-sul-sao-paulo-sp-300m2-id-2916496748/"
- },
- "zap:venda:2916527465": {
-  "address": "Rua João Cachoeira 892",
-  "area": 108.0,
-  "bedrooms": 2,
-  "business": "venda",
-  "condo": 1358.0,
-  "extra": "",
-  "id": "2916527465",
-  "neighborhood": "Vila Nova Conceição",
-  "parking": null,
-  "price": 1090000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-vila-nova-conceicao-zona-sul-sao-paulo-sp-108m2-id-2916527465/"
  },
  "zap:venda:2916533550": {
   "address": "Rua Brigadeiro Haroldo Veloso",
@@ -274085,54 +273826,6 @@
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-piscina-itaim-bibi-zona-sul-sao-paulo-sp-267m2-id-2917629674/"
  },
- "zap:venda:2917629795": {
-  "address": "Rua Tabapuã",
-  "area": 128.0,
-  "bedrooms": 3,
-  "business": "venda",
-  "condo": 2600.0,
-  "extra": "",
-  "id": "2917629795",
-  "neighborhood": "Itaim Bibi",
-  "parking": 1,
-  "price": 1500000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-128m2-id-2917629795/"
- },
- "zap:venda:2917635574": {
-  "address": "Rua Pedroso Alvarenga 466",
-  "area": 112.0,
-  "bedrooms": 3,
-  "business": "venda",
-  "condo": 2625.0,
-  "extra": "",
-  "id": "2917635574",
-  "neighborhood": "Itaim Bibi",
-  "parking": 2,
-  "price": 1915000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-112m2-id-2917635574/"
- },
- "zap:venda:2917655154": {
-  "address": "Rua Antônio Felício 84",
-  "area": 120.0,
-  "bedrooms": 3,
-  "business": "venda",
-  "condo": 2091.0,
-  "extra": "",
-  "id": "2917655154",
-  "neighborhood": "Itaim Bibi",
-  "parking": 1,
-  "price": 1930000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-piscina-itaim-bibi-zona-sul-sao-paulo-sp-120m2-id-2917655154/"
- },
  "zap:venda:2917661639": {
   "address": "Avenida Hélio Pellegrino 650",
   "area": 359.0,
@@ -274202,22 +273895,6 @@
   "title": "",
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-1-quarto-com-piscina-moema-zona-sul-sao-paulo-sp-104m2-id-2917668201/"
- },
- "zap:venda:2917669238": {
-  "address": "Rua Doutor Renato Paes de Barros",
-  "area": 128.0,
-  "bedrooms": 3,
-  "business": "venda",
-  "condo": 2100.0,
-  "extra": "",
-  "id": "2917669238",
-  "neighborhood": "Itaim Bibi",
-  "parking": 1,
-  "price": 3200000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-128m2-id-2917669238/"
  },
  "zap:venda:2917678062": {
   "address": "Rua Domingos Leme 393",
@@ -274364,22 +274041,6 @@
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-4-quartos-com-ar-condicionado-itaim-bibi-zona-sul-sao-paulo-sp-332m2-id-2917691671/"
  },
- "zap:venda:2917696264": {
-  "address": "Rua Antônio Felício",
-  "area": 211.0,
-  "bedrooms": 5,
-  "business": "venda",
-  "condo": 3950.0,
-  "extra": "",
-  "id": "2917696264",
-  "neighborhood": "Itaim Bibi",
-  "parking": 2,
-  "price": 3200000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-5-quartos-com-piscina-itaim-bibi-zona-sul-sao-paulo-sp-211m2-id-2917696264/"
- },
  "zap:venda:2917699495": {
   "address": "",
   "air_conditioning": true,
@@ -274445,22 +274106,6 @@
   "title": "",
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-4-quartos-com-academia-vila-nova-conceicao-zona-sul-sao-paulo-sp-358m2-id-2917711738/"
- },
- "zap:venda:2917712703": {
-  "address": "Rua Brasília",
-  "area": 130.0,
-  "bedrooms": 3,
-  "business": "venda",
-  "condo": 4990.0,
-  "extra": "",
-  "id": "2917712703",
-  "neighborhood": "Itaim Bibi",
-  "parking": 2,
-  "price": 3095000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-130m2-id-2917712703/"
  },
  "zap:venda:2917712718": {
   "address": "Rua Itacema 100",
@@ -274544,22 +274189,6 @@
   "title": "",
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-cozinha-jardim-europa-zona-oeste-sao-paulo-sp-200m2-id-2917714741/"
- },
- "zap:venda:2917715245": {
-  "address": "Rua Bandeira Paulista 1022",
-  "area": 303.0,
-  "bedrooms": 4,
-  "business": "venda",
-  "condo": 7000.0,
-  "extra": "",
-  "id": "2917715245",
-  "neighborhood": "Itaim Bibi",
-  "parking": 4,
-  "price": 11900000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-4-quartos-com-varanda-gourmet-itaim-bibi-zona-sul-sao-paulo-sp-303m2-id-2917715245/"
  },
  "zap:venda:2917718384": {
   "address": "Rua Itacema 100",
@@ -275631,22 +275260,6 @@
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-4-quartos-com-piscina-vila-nova-conceicao-zona-sul-sao-paulo-sp-358m2-id-2917738222/"
  },
- "zap:venda:2917738253": {
-  "address": "Rua Viradouro 30",
-  "area": 114.0,
-  "bedrooms": 2,
-  "business": "venda",
-  "condo": 3218.0,
-  "extra": "",
-  "id": "2917738253",
-  "neighborhood": "Itaim Bibi",
-  "parking": 3,
-  "price": 2650000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-piscina-itaim-bibi-zona-sul-sao-paulo-sp-114m2-id-2917738253/"
- },
  "zap:venda:2917738848": {
   "address": "Rua Bueno Brandão 435",
   "area": 103.0,
@@ -275662,22 +275275,6 @@
   "title": "",
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-piscina-vila-nova-conceicao-zona-sul-sao-paulo-sp-103m2-id-2917738848/"
- },
- "zap:venda:2917739071": {
-  "address": "Rua Itacema 97",
-  "area": 160.0,
-  "bedrooms": 3,
-  "business": "venda",
-  "condo": 2900.0,
-  "extra": "",
-  "id": "2917739071",
-  "neighborhood": "Itaim Bibi",
-  "parking": 2,
-  "price": 3400000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-piscina-itaim-bibi-zona-sul-sao-paulo-sp-160m2-id-2917739071/"
  },
  "zap:venda:2917739191": {
   "address": "Rua Itacema 100",
@@ -276492,22 +276089,6 @@
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-academia-vila-nova-conceicao-zona-sul-sao-paulo-sp-116m2-id-2917817839/"
  },
- "zap:venda:2917817940": {
-  "address": "Avenida Horácio Lafer",
-  "area": 210.0,
-  "bedrooms": 4,
-  "business": "venda",
-  "condo": 5342.0,
-  "extra": "",
-  "id": "2917817940",
-  "neighborhood": "Itaim Bibi",
-  "parking": 3,
-  "price": 6200000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-4-quartos-com-churrasqueira-itaim-bibi-zona-sul-sao-paulo-sp-210m2-id-2917817940/"
- },
  "zap:venda:2917820384": {
   "address": "Rua Dina 76",
   "area": 162.0,
@@ -277139,22 +276720,6 @@
   "title": "",
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-piscina-vila-nova-conceicao-zona-sul-sao-paulo-sp-265m2-id-2917874688/"
- },
- "zap:venda:2917875113": {
-  "address": "Rua Leopoldo Couto Magalhães Júnior 623",
-  "area": 335.0,
-  "bedrooms": 4,
-  "business": "venda",
-  "condo": 7380.0,
-  "extra": "",
-  "id": "2917875113",
-  "neighborhood": "Itaim Bibi",
-  "parking": 4,
-  "price": 16960000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-4-quartos-mobiliado-itaim-bibi-zona-sul-sao-paulo-sp-335m2-id-2917875113/"
  },
  "zap:venda:2917875523": {
   "address": "Rua Doutor Renato Paes de Barros 956",
@@ -279421,22 +278986,6 @@
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-4-quartos-com-piscina-vila-nova-conceicao-zona-sul-sao-paulo-sp-358m2-id-2917933094/"
  },
- "zap:venda:2917933401": {
-  "address": "Rua Bandeira Paulista",
-  "area": 148.0,
-  "bedrooms": 3,
-  "business": "venda",
-  "condo": 3510.0,
-  "extra": "",
-  "id": "2917933401",
-  "neighborhood": "Itaim Bibi",
-  "parking": 2,
-  "price": 2890000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-148m2-id-2917933401/"
- },
  "zap:venda:2917933756": {
   "address": "Rua Oscar Pereira da Silva 103",
   "area": 250.0,
@@ -279715,22 +279264,6 @@
   "title": "",
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-piscina-itaim-bibi-zona-sul-sao-paulo-sp-198m2-id-2917954599/"
- },
- "zap:venda:2917954669": {
-  "address": "Rua Bandeira Paulista",
-  "area": 148.0,
-  "bedrooms": 3,
-  "business": "venda",
-  "condo": 3510.0,
-  "extra": "",
-  "id": "2917954669",
-  "neighborhood": "Itaim Bibi",
-  "parking": 2,
-  "price": 2890000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-elevador-itaim-bibi-zona-sul-sao-paulo-sp-148m2-id-2917954669/"
  },
  "zap:venda:2917954918": {
   "address": "Rua Balthazar da Veiga 500",
@@ -281639,7 +281172,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-closet-itaim-bibi-zona-sul-sao-paulo-sp-200m2-id-2918143634/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-hidromassagem-itaim-bibi-zona-sul-sao-paulo-sp-200m2-id-2918143634/"
  },
  "zap:venda:2918145944": {
   "address": "Rua Jacques Félix 162",
@@ -283866,22 +283399,6 @@
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-academia-itaim-bibi-zona-sul-sao-paulo-sp-185m2-id-2918397287/"
  },
- "zap:venda:2918398252": {
-  "address": "Rua Luís Dias 107",
-  "area": 294.0,
-  "bedrooms": 4,
-  "business": "venda",
-  "condo": 4100.0,
-  "extra": "",
-  "id": "2918398252",
-  "neighborhood": "Itaim Bibi",
-  "parking": 3,
-  "price": 4560000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-4-quartos-com-piscina-itaim-bibi-zona-sul-sao-paulo-sp-294m2-id-2918398252/"
- },
  "zap:venda:2918399939": {
   "address": "",
   "air_conditioning": true,
@@ -284842,22 +284359,6 @@
   "title": "",
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-mobiliado-itaim-bibi-zona-sul-sao-paulo-sp-105m2-id-2918502573/"
- },
- "zap:venda:2918502776": {
-  "address": "Rua Doutor Renato Paes de Barros",
-  "area": 105.0,
-  "bedrooms": 3,
-  "business": "venda",
-  "condo": 1900.0,
-  "extra": "",
-  "id": "2918502776",
-  "neighborhood": "Itaim Bibi",
-  "parking": 2,
-  "price": 1397200.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-academia-itaim-bibi-zona-sul-sao-paulo-sp-105m2-id-2918502776/"
  },
  "zap:venda:2918504850": {
   "address": "Rua João Cachoeira 713",
@@ -286189,22 +285690,6 @@
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-cozinha-moema-zona-sul-sao-paulo-sp-190m2-id-2918566808/"
  },
- "zap:venda:2918568140": {
-  "address": "",
-  "area": 149.0,
-  "bedrooms": 3,
-  "business": "venda",
-  "condo": 3510.0,
-  "extra": "",
-  "id": "2918568140",
-  "neighborhood": "Itaim Bibi",
-  "parking": 2,
-  "price": 2830000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-149m2-id-2918568140/"
- },
  "zap:venda:2918571294": {
   "address": "",
   "air_conditioning": true,
@@ -286327,22 +285812,6 @@
   "title": "",
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-piscina-itaim-bibi-zona-sul-sao-paulo-sp-297m2-id-2918572466/"
- },
- "zap:venda:2918573243": {
-  "address": "",
-  "area": 192.0,
-  "bedrooms": 3,
-  "business": "venda",
-  "condo": 3900.0,
-  "extra": "",
-  "id": "2918573243",
-  "neighborhood": "Vila Nova Conceição",
-  "parking": 3,
-  "price": 7480000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-varanda-itaim-bibi-zona-sul-sao-paulo-sp-192m2-id-2918573243/"
  },
  "zap:venda:2918573244": {
   "address": "Rua Clodomiro Amazonas",
@@ -288707,22 +288176,6 @@
   "title": "",
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-4-quartos-com-piscina-moema-zona-sul-sao-paulo-sp-335m2-id-2918737027/"
- },
- "zap:venda:2918737403": {
-  "address": "",
-  "area": 570.0,
-  "bedrooms": 5,
-  "business": "venda",
-  "condo": 10000.0,
-  "extra": "",
-  "id": "2918737403",
-  "neighborhood": "Itaim Bibi",
-  "parking": 6,
-  "price": 39500000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-5-quartos-com-piscina-itaim-bibi-zona-sul-sao-paulo-sp-570m2-id-2918737403/"
  },
  "zap:venda:2918737406": {
   "address": "",
@@ -293788,54 +293241,6 @@
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-mobiliado-moema-zona-sul-sao-paulo-sp-184m2-id-2918865256/"
  },
- "zap:venda:2918865628": {
-  "address": "Rua Pedroso Alvarenga",
-  "area": 117.0,
-  "bedrooms": 2,
-  "business": "venda",
-  "condo": 2000.0,
-  "extra": "",
-  "id": "2918865628",
-  "neighborhood": "Itaim Bibi",
-  "parking": 1,
-  "price": 1639000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-area-de-servico-itaim-bibi-zona-sul-sao-paulo-sp-117m2-id-2918865628/"
- },
- "zap:venda:2918866503": {
-  "address": "Avenida Santo Amaro",
-  "area": 110.0,
-  "bedrooms": 4,
-  "business": "venda",
-  "condo": 1800.0,
-  "extra": "",
-  "id": "2918866503",
-  "neighborhood": "Vila Nova Conceição",
-  "parking": 3,
-  "price": 2600000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-4-quartos-com-ar-condicionado-itaim-bibi-zona-sul-sao-paulo-sp-110m2-id-2918866503/"
- },
- "zap:venda:2918867460": {
-  "address": "Rua Japão",
-  "area": 163.0,
-  "bedrooms": 6,
-  "business": "venda",
-  "condo": 2958.0,
-  "extra": "",
-  "id": "2918867460",
-  "neighborhood": "Itaim Bibi",
-  "parking": 2,
-  "price": 2990000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-6-quartos-com-varanda-itaim-bibi-zona-sul-sao-paulo-sp-163m2-id-2918867460/"
- },
  "zap:venda:2918868579": {
   "address": "Rua Periquito 160",
   "air_conditioning": true,
@@ -295024,22 +294429,6 @@
   "title": "",
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-8-quartos-com-hall-de-servico-independente-itaim-bibi-zona-sul-sao-paulo-sp-268m2-id-2918939903/"
- },
- "zap:venda:2918939951": {
-  "address": "Avenida Hélio Pellegrino 568",
-  "area": 358.0,
-  "bedrooms": 4,
-  "business": "venda",
-  "condo": 7826.0,
-  "extra": "",
-  "id": "2918939951",
-  "neighborhood": "Vila Nova Conceição",
-  "parking": 4,
-  "price": 14900000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-4-quartos-vila-nova-conceicao-zona-sul-sao-paulo-sp-358m2-id-2918939951/"
  },
  "zap:venda:2918940597": {
   "address": "Rua Doutor Renato Paes de Barros",
@@ -304244,22 +303633,6 @@
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-piscina-itaim-bibi-zona-sul-sao-paulo-sp-181m2-id-2919391436/"
  },
- "zap:venda:2919391446": {
-  "address": "Rua Pedroso Alvarenga 408",
-  "area": 108.0,
-  "bedrooms": 3,
-  "business": "venda",
-  "condo": 2422.0,
-  "extra": "",
-  "id": "2919391446",
-  "neighborhood": "Itaim Bibi",
-  "parking": 1,
-  "price": 1290100.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-108m2-id-2919391446/"
- },
  "zap:venda:2919391469": {
   "address": "Rua Leopoldo Couto Magalhães Júnior 1207",
   "area": 570.0,
@@ -305213,22 +304586,6 @@
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-mobiliado-moema-zona-sul-sao-paulo-sp-173m2-id-2919468840/"
  },
- "zap:venda:2919470193": {
-  "address": "Rua Leopoldo Couto Magalhães Júnior",
-  "area": 158.0,
-  "bedrooms": 6,
-  "business": "venda",
-  "condo": 3100.0,
-  "extra": "",
-  "id": "2919470193",
-  "neighborhood": "Itaim Bibi",
-  "parking": 3,
-  "price": 4600000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-6-quartos-com-varanda-itaim-bibi-zona-sul-sao-paulo-sp-158m2-id-2919470193/"
- },
  "zap:venda:2919470358": {
   "address": "Rua Doutor Renato Paes de Barros 502",
   "area": 120.0,
@@ -305266,22 +304623,6 @@
   "title": "",
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-4-quartos-com-ar-condicionado-moema-zona-sul-sao-paulo-sp-244m2-id-2919470367/"
- },
- "zap:venda:2919473147": {
-  "address": "Rua Tabapuã",
-  "area": 126.0,
-  "bedrooms": 3,
-  "business": "venda",
-  "condo": 2600.0,
-  "extra": "",
-  "id": "2919473147",
-  "neighborhood": "Itaim Bibi",
-  "parking": 2,
-  "price": 2750000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-mobiliado-itaim-bibi-zona-sul-sao-paulo-sp-126m2-id-2919473147/"
  },
  "zap:venda:2919480381": {
   "address": "Rua Itacema",
@@ -306351,22 +305692,6 @@
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-academia-vila-nova-conceicao-zona-sul-sao-paulo-sp-377m2-id-2919549786/"
  },
- "zap:venda:2919550442": {
-  "address": "Rua Luísa Júlia",
-  "area": 120.0,
-  "bedrooms": 3,
-  "business": "venda",
-  "condo": 1800.0,
-  "extra": "",
-  "id": "2919550442",
-  "neighborhood": "Itaim Bibi",
-  "parking": 1,
-  "price": 2250000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-mobiliado-itaim-bibi-zona-sul-sao-paulo-sp-120m2-id-2919550442/"
- },
  "zap:venda:2919550933": {
   "address": "Rua Araguari",
   "air_conditioning": null,
@@ -307053,22 +306378,6 @@
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-lavabo-vila-nova-conceicao-zona-sul-sao-paulo-sp-116m2-id-2919625859/"
  },
- "zap:venda:2919631995": {
-  "address": "Rua Bandeira Paulista",
-  "area": 124.0,
-  "bedrooms": 1,
-  "business": "venda",
-  "condo": 1500.0,
-  "extra": "",
-  "id": "2919631995",
-  "neighborhood": "Itaim Bibi",
-  "parking": 1,
-  "price": 3490000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-cobertura-1-quarto-mobiliado-itaim-bibi-zona-sul-sao-paulo-sp-124m2-id-2919631995/"
- },
  "zap:venda:2919632452": {
   "address": "Rua Coronel Artur de Paula Ferreira",
   "air_conditioning": null,
@@ -307318,22 +306627,6 @@
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-piso-de-madeira-itaim-bibi-zona-sul-sao-paulo-sp-100m2-id-2919643029/"
  },
- "zap:venda:2919643043": {
-  "address": "Rua Diogo Jácome 954",
-  "area": 104.0,
-  "bedrooms": 1,
-  "business": "venda",
-  "condo": 2154.0,
-  "extra": "",
-  "id": "2919643043",
-  "neighborhood": "Vila Nova Conceição",
-  "parking": 1,
-  "price": 2000000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-1-quarto-com-escritorio-vila-nova-conceicao-zona-sul-sao-paulo-sp-104m2-id-2919643043/"
- },
  "zap:venda:2919643277": {
   "address": "Rua Graúna",
   "air_conditioning": true,
@@ -307475,22 +306768,6 @@
   "title": "",
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-105m2-id-2919647054/"
- },
- "zap:venda:2919647083": {
-  "address": "Rua Itacema",
-  "area": 146.0,
-  "bedrooms": 3,
-  "business": "venda",
-  "condo": 2800.0,
-  "extra": "",
-  "id": "2919647083",
-  "neighborhood": "Itaim Bibi",
-  "parking": 1,
-  "price": 1900000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-146m2-id-2919647083/"
  },
  "zap:venda:2919647086": {
   "address": "Rua Urimonduba",
@@ -313932,54 +313209,6 @@
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-elevador-itaim-bibi-zona-sul-sao-paulo-sp-147m2-id-2919965680/"
  },
- "zap:venda:2919965701": {
-  "address": "Rua Joaquim Floriano 189",
-  "area": 103.0,
-  "bedrooms": 2,
-  "business": "venda",
-  "condo": 927.0,
-  "extra": "",
-  "id": "2919965701",
-  "neighborhood": "Itaim Bibi",
-  "parking": 1,
-  "price": 3072495.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-piscina-itaim-bibi-zona-sul-sao-paulo-sp-103m2-id-2919965701/"
- },
- "zap:venda:2919966302": {
-  "address": "Rua Leopoldo Couto Magalhães Júnior 356",
-  "area": 100.0,
-  "bedrooms": 3,
-  "business": "venda",
-  "condo": 900.0,
-  "extra": "",
-  "id": "2919966302",
-  "neighborhood": "Itaim Bibi",
-  "parking": 2,
-  "price": 4081990.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-piscina-itaim-bibi-zona-sul-sao-paulo-sp-100m2-id-2919966302/"
- },
- "zap:venda:2919966307": {
-  "address": "Rua Leopoldo Couto Magalhães Júnior 356",
-  "area": 127.0,
-  "bedrooms": 2,
-  "business": "venda",
-  "condo": 1143.0,
-  "extra": "",
-  "id": "2919966307",
-  "neighborhood": "Itaim Bibi",
-  "parking": 2,
-  "price": 4784330.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-piscina-itaim-bibi-zona-sul-sao-paulo-sp-127m2-id-2919966307/"
- },
  "zap:venda:2919966547": {
   "address": "Rua da Mata 129",
   "air_conditioning": true,
@@ -314822,22 +314051,6 @@
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-mobiliado-vila-nova-conceicao-zona-sul-sao-paulo-sp-112m2-id-2919992207/"
  },
- "zap:venda:2919993638": {
-  "address": "Rua Jesuíno Arruda",
-  "area": 214.0,
-  "bedrooms": 3,
-  "business": "venda",
-  "condo": 4570.0,
-  "extra": "",
-  "id": "2919993638",
-  "neighborhood": "Itaim Bibi",
-  "parking": 2,
-  "price": 4200000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-214m2-id-2919993638/"
- },
  "zap:venda:2919993984": {
   "address": "Rua Domingos Fernandes",
   "area": 312.0,
@@ -315308,22 +314521,6 @@
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-piscina-vila-nova-conceicao-zona-sul-sao-paulo-sp-102m2-id-2920018387/"
  },
- "zap:venda:2920019244": {
-  "address": "Rua Itacema",
-  "area": 172.0,
-  "bedrooms": 3,
-  "business": "venda",
-  "condo": 3050.0,
-  "extra": "",
-  "id": "2920019244",
-  "neighborhood": "Itaim Bibi",
-  "parking": 3,
-  "price": 2900000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-piscina-itaim-bibi-zona-sul-sao-paulo-sp-172m2-id-2920019244/"
- },
  "zap:venda:2920019486": {
   "address": "Rua Antônio Felício",
   "area": 211.0,
@@ -315545,22 +314742,6 @@
   "title": "",
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-piscina-vila-nova-conceicao-zona-sul-sao-paulo-sp-111m2-id-2920030536/"
- },
- "zap:venda:2920030991": {
-  "address": "",
-  "area": 140.0,
-  "bedrooms": 3,
-  "business": "venda",
-  "condo": 2740.0,
-  "extra": "",
-  "id": "2920030991",
-  "neighborhood": "Itaim Bibi",
-  "parking": 0,
-  "price": 1930000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-140m2-id-2920030991/"
  },
  "zap:venda:2920037490": {
   "address": "Rua Bandeira Paulista 142",
@@ -316208,22 +315389,6 @@
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-4-quartos-com-piscina-itaim-bibi-zona-sul-sao-paulo-sp-289m2-id-2920089605/"
  },
- "zap:venda:2920091292": {
-  "address": "Rua Pedroso Alvarenga 725",
-  "area": 128.0,
-  "bedrooms": 3,
-  "business": "venda",
-  "condo": 1340.0,
-  "extra": "",
-  "id": "2920091292",
-  "neighborhood": "Itaim Bibi",
-  "parking": 1,
-  "price": 2000000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-mobiliado-itaim-bibi-zona-sul-sao-paulo-sp-128m2-id-2920091292/"
- },
  "zap:venda:2920093855": {
   "address": "Rua Manuel Guedes 134",
   "area": 190.0,
@@ -316532,22 +315697,6 @@
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-interfone-itaim-bibi-zona-sul-sao-paulo-sp-185m2-id-2920103937/"
  },
- "zap:venda:2920104246": {
-  "address": "Rua Itacema 291",
-  "area": 137.0,
-  "bedrooms": 3,
-  "business": "venda",
-  "condo": 2740.0,
-  "extra": "",
-  "id": "2920104246",
-  "neighborhood": "Itaim Bibi",
-  "parking": 1,
-  "price": 1930000.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-137m2-id-2920104246/"
- },
  "zap:venda:2920104343": {
   "address": "Rua Doutor Renato Paes de Barros 188",
   "area": 217.0,
@@ -316756,22 +315905,6 @@
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-4-quartos-com-piscina-moema-zona-sul-sao-paulo-sp-640m2-id-2920105503/"
  },
- "zap:venda:2920105530": {
-  "address": "Rua Itacema 129",
-  "area": 136.0,
-  "bedrooms": 3,
-  "business": "venda",
-  "condo": 1580.0,
-  "extra": "",
-  "id": "2920105530",
-  "neighborhood": "Itaim Bibi",
-  "parking": 1,
-  "price": 1534140.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-piscina-itaim-bibi-zona-sul-sao-paulo-sp-136m2-id-2920105530/"
- },
  "zap:venda:2920107189": {
   "address": "Rua Bandeira Paulista 49",
   "air_conditioning": null,
@@ -316859,22 +315992,6 @@
   "title": "",
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-4-quartos-vila-nova-conceicao-zona-sul-sao-paulo-sp-358m2-id-2920107610/"
- },
- "zap:venda:2920107612": {
-  "address": "Rua Brasília 80",
-  "area": 181.0,
-  "bedrooms": 3,
-  "business": "venda",
-  "condo": 3000.0,
-  "extra": "",
-  "id": "2920107612",
-  "neighborhood": "Itaim Bibi",
-  "parking": 2,
-  "price": 5459560.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-181m2-id-2920107612/"
  },
  "zap:venda:2920108517": {
   "address": "Rua Doutor Renato Paes de Barros 56",
@@ -317005,22 +316122,6 @@
   "title": "",
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-elevador-itaim-bibi-zona-sul-sao-paulo-sp-149m2-id-2920109971/"
- },
- "zap:venda:2920110265": {
-  "address": "Rua Doutor Renato Paes de Barros 329",
-  "area": 150.0,
-  "bedrooms": 3,
-  "business": "venda",
-  "condo": 2800.0,
-  "extra": "",
-  "id": "2920110265",
-  "neighborhood": "Itaim Bibi",
-  "parking": 2,
-  "price": 2399160.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-piscina-itaim-bibi-zona-sul-sao-paulo-sp-150m2-id-2920110265/"
  },
  "zap:venda:2920110290": {
   "address": "Rua Professor Carlos de Carvalho 75",
@@ -318041,38 +317142,6 @@
   "title": "",
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-elevador-itaim-bibi-zona-sul-sao-paulo-sp-138m2-id-2920116760/"
- },
- "zap:venda:2920116826": {
-  "address": "Avenida Horácio Lafer 702",
-  "area": 394.0,
-  "bedrooms": 3,
-  "business": "venda",
-  "condo": 7500.0,
-  "extra": "",
-  "id": "2920116826",
-  "neighborhood": "Itaim Bibi",
-  "parking": 6,
-  "price": 8299470.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-piscina-itaim-bibi-zona-sul-sao-paulo-sp-394m2-id-2920116826/"
- },
- "zap:venda:2920117019": {
-  "address": "Rua Bueno Brandão 366",
-  "area": 154.0,
-  "bedrooms": 2,
-  "business": "venda",
-  "condo": 4168.0,
-  "extra": "",
-  "id": "2920117019",
-  "neighborhood": "Vila Nova Conceição",
-  "parking": 2,
-  "price": 4112380.0,
-  "source": "zap",
-  "title": "",
-  "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-academia-vila-nova-conceicao-zona-sul-sao-paulo-sp-154m2-id-2920117019/"
  },
  "zap:venda:2920117070": {
   "address": "Rua Doutor Renato Paes de Barros 502",
@@ -379013,19 +378082,28 @@
  },
  "zap:venda:2920840892": {
   "address": "Rua Doutor Mário Ferraz",
+  "air_conditioning": null,
+  "appraisal": null,
   "area": 151.0,
+  "auction_kind": null,
+  "bbq": null,
   "bedrooms": 1,
   "business": "venda",
   "condo": 4811.0,
   "extra": "",
+  "financing": null,
   "floor": null,
+  "free_view": null,
   "geo_approx": true,
   "id": "2920840892",
   "lat": -23.583,
-  "lon": -46.685,
+  "lon": -46.686,
   "neighborhood": "Jardim Paulistano",
+  "occupied": null,
   "parking": 3,
+  "pool": null,
   "price": 8000000.0,
+  "rounds": null,
   "source": "zap",
   "title": "",
   "total_monthly": null,
@@ -444471,7 +443549,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-salao-de-festas-moema-zona-sul-sao-paulo-sp-105m2-id-2921934151/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-moema-zona-sul-sao-paulo-sp-105m2-id-2921934151/"
  },
  "zap:venda:2921935294": {
   "address": "Rua Silva Correia 125",
@@ -535222,7 +534300,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-closet-itaim-bibi-zona-sul-sao-paulo-sp-224m2-id-2923107017/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-sala-grande-itaim-bibi-zona-sul-sao-paulo-sp-224m2-id-2923107017/"
  },
  "zap:venda:2923107029": {
   "address": "Rua Tabapuã 38",
@@ -535251,7 +534329,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-164m2-id-2923107029/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-varanda-itaim-bibi-zona-sul-sao-paulo-sp-164m2-id-2923107029/"
  },
  "zap:venda:2923107193": {
   "address": "Rua Professor Filadelfo Azevedo 753",
@@ -535425,7 +534503,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-moema-zona-sul-sao-paulo-sp-125m2-id-2923108370/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-ar-condicionado-moema-zona-sul-sao-paulo-sp-125m2-id-2923108370/"
  },
  "zap:venda:2923108701": {
   "address": "Rua Jacques Félix 175",
@@ -535570,7 +534648,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-moema-zona-sul-sao-paulo-sp-105m2-id-2923109210/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-salao-de-festas-moema-zona-sul-sao-paulo-sp-105m2-id-2923109210/"
  },
  "zap:venda:2923109327": {
   "address": "Rua Diogo Jácome 554",
@@ -536237,7 +535315,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-varanda-moema-zona-sul-sao-paulo-sp-375m2-id-2923111288/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-moema-zona-sul-sao-paulo-sp-375m2-id-2923111288/"
  },
  "zap:venda:2923111292": {
   "address": "Rua Escobar Ortiz 698",
@@ -536324,7 +535402,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-vila-nova-conceicao-zona-sul-sao-paulo-sp-151m2-id-2923111323/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-armario-de-cozinha-vila-nova-conceicao-zona-sul-sao-paulo-sp-151m2-id-2923111323/"
  },
  "zap:venda:2923111443": {
   "address": "Rua Araguari 514",
@@ -537194,7 +536272,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-4-quartos-com-acesso-24-horas-vila-nova-conceicao-zona-sul-sao-paulo-sp-400m2-id-2923113045/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-4-quartos-vila-nova-conceicao-zona-sul-sao-paulo-sp-400m2-id-2923113045/"
  },
  "zap:venda:2923113152": {
   "address": "Rua Balthazar da Veiga 161",
@@ -537339,7 +536417,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-itaim-bibi-zona-sul-sao-paulo-sp-117m2-id-2923113295/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-ar-condicionado-itaim-bibi-zona-sul-sao-paulo-sp-117m2-id-2923113295/"
  },
  "zap:venda:2923113312": {
   "address": "Rua Pedroso Alvarenga 101",
@@ -537455,7 +536533,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-varanda-moema-zona-sul-sao-paulo-sp-105m2-id-2923113457/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-armario-de-cozinha-moema-zona-sul-sao-paulo-sp-105m2-id-2923113457/"
  },
  "zap:venda:2923113500": {
   "address": "Rua Marcos Lopes 272",
@@ -538702,7 +537780,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-itaim-bibi-zona-sul-sao-paulo-sp-248m2-id-2923115829/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-ar-condicionado-itaim-bibi-zona-sul-sao-paulo-sp-248m2-id-2923115829/"
  },
  "zap:venda:2923115868": {
   "address": "Rua Urimonduba 171",
@@ -539079,7 +538157,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-cobertura-3-quartos-com-closet-itaim-bibi-zona-sul-sao-paulo-sp-260m2-id-2923116631/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-cobertura-3-quartos-com-ar-condicionado-itaim-bibi-zona-sul-sao-paulo-sp-260m2-id-2923116631/"
  },
  "zap:venda:2923116675": {
   "address": "Rua Leopoldo Couto Magalhães Júnior 623",
@@ -539195,7 +538273,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-armario-de-cozinha-vila-olimpia-zona-sul-sao-paulo-sp-116m2-id-2923116836/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-vila-olimpia-zona-sul-sao-paulo-sp-116m2-id-2923116836/"
  },
  "zap:venda:2923116847": {
   "address": "Rua Itacema 100",
@@ -539456,7 +538534,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-playground-vila-uberabinha-zona-sul-sao-paulo-sp-345m2-id-2923117289/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-vila-uberabinha-zona-sul-sao-paulo-sp-345m2-id-2923117289/"
  },
  "zap:venda:2923117345": {
   "address": "Rua Jesuíno Arruda 122",
@@ -539706,8 +538784,8 @@
   "free_view": null,
   "geo_approx": true,
   "id": "2923117661",
-  "lat": -23.605,
-  "lon": -46.672,
+  "lat": -23.604,
+  "lon": -46.671,
   "neighborhood": "Vila Uberabinha",
   "occupied": null,
   "parking": 4,
@@ -539886,7 +538964,7 @@
   "occupied": null,
   "parking": 4,
   "pool": "predio",
-  "price": 5967720.0,
+  "price": 6028000.0,
   "rounds": null,
   "source": "zap",
   "title": "",
@@ -540239,7 +539317,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-closet-itaim-bibi-zona-sul-sao-paulo-sp-160m2-id-2923119250/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-160m2-id-2923119250/"
  },
  "zap:venda:2923119283": {
   "address": "Rua Professor Artur Ramos 275",
@@ -540529,7 +539607,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-sala-de-jantar-vila-nova-conceicao-zona-sul-sao-paulo-sp-100m2-id-2923119707/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-vila-nova-conceicao-zona-sul-sao-paulo-sp-100m2-id-2923119707/"
  },
  "zap:venda:2923119717": {
   "address": "Rua Gararu 202",
@@ -540906,7 +539984,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-playground-itaim-bibi-zona-sul-sao-paulo-sp-125m2-id-2923120384/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-125m2-id-2923120384/"
  },
  "zap:venda:2923120386": {
   "address": "Rua Inhambú 1069",
@@ -541573,7 +540651,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-elevador-itaim-bibi-zona-sul-sao-paulo-sp-158m2-id-2923121276/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-escritorio-itaim-bibi-zona-sul-sao-paulo-sp-158m2-id-2923121276/"
  },
  "zap:venda:2923121279": {
   "address": "Rua Doutor Mário Ferraz 376",
@@ -541950,7 +541028,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-salao-de-festas-itaim-bibi-zona-sul-sao-paulo-sp-194m2-id-2923122012/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-ar-condicionado-itaim-bibi-zona-sul-sao-paulo-sp-194m2-id-2923122012/"
  },
  "zap:venda:2923122022": {
   "address": "Rua Itacema 292",
@@ -542327,7 +541405,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-136m2-id-2923123046/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-armario-de-cozinha-itaim-bibi-zona-sul-sao-paulo-sp-136m2-id-2923123046/"
  },
  "zap:venda:2923123138": {
   "address": "Rua Virgílio Várzea 147",
@@ -542403,8 +541481,8 @@
   "free_view": null,
   "geo_approx": true,
   "id": "2923123185",
-  "lat": -23.58,
-  "lon": -46.68,
+  "lat": -23.581,
+  "lon": -46.679,
   "neighborhood": "Jardim Europa",
   "occupied": null,
   "parking": 4,
@@ -542755,7 +541833,7 @@
   "lon": -46.673203,
   "neighborhood": "Vila Uberabinha",
   "occupied": null,
-  "parking": 3,
+  "parking": 4,
   "pool": "predio",
   "price": 2750000.0,
   "rounds": null,
@@ -542849,7 +541927,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-154m2-id-2923124163/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-ar-condicionado-itaim-bibi-zona-sul-sao-paulo-sp-154m2-id-2923124163/"
  },
  "zap:venda:2923124188": {
   "address": "Rua Inhambú 1227",
@@ -542965,7 +542043,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-itaim-bibi-zona-sul-sao-paulo-sp-149m2-id-2923124301/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-ar-condicionado-itaim-bibi-zona-sul-sao-paulo-sp-149m2-id-2923124301/"
  },
  "zap:venda:2923124302": {
   "address": "Rua Amauri 232",
@@ -543081,7 +542159,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-jardim-itaim-bibi-zona-sul-sao-paulo-sp-115m2-id-2923124412/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-115m2-id-2923124412/"
  },
  "zap:venda:2923124538": {
   "address": "Rua Itacema 100",
@@ -543226,7 +542304,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-varanda-itaim-bibi-zona-sul-sao-paulo-sp-102m2-id-2923124770/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-102m2-id-2923124770/"
  },
  "zap:venda:2923124902": {
   "address": "Avenida das Nações Unidas 14500",
@@ -543545,7 +542623,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-130m2-id-2923125180/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-armario-de-cozinha-itaim-bibi-zona-sul-sao-paulo-sp-130m2-id-2923125180/"
  },
  "zap:venda:2923125243": {
   "address": "Avenida Hélio Pellegrino 454",
@@ -543690,7 +542768,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-moveis-planejados-moema-zona-sul-sao-paulo-sp-345m2-id-2923125569/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-elevador-moema-zona-sul-sao-paulo-sp-345m2-id-2923125569/"
  },
  "zap:venda:2923125573": {
   "address": "Avenida das Nações Unidas 14500",
@@ -544183,7 +543261,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-armario-de-cozinha-itaim-bibi-zona-sul-sao-paulo-sp-158m2-id-2923126568/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-158m2-id-2923126568/"
  },
  "zap:venda:2923126650": {
   "address": "Rua Leopoldo Couto Magalhães Júnior 1142",
@@ -544241,7 +543319,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-elevador-itaim-bibi-zona-sul-sao-paulo-sp-137m2-id-2923126743/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-ar-condicionado-itaim-bibi-zona-sul-sao-paulo-sp-137m2-id-2923126743/"
  },
  "zap:venda:2923126881": {
   "address": "Rua Pais de Araújo 59",
@@ -544560,7 +543638,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-playground-itaim-bibi-zona-sul-sao-paulo-sp-145m2-id-2923127552/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-145m2-id-2923127552/"
  },
  "zap:venda:2923127573": {
   "address": "Avenida das Nações Unidas 14500",
@@ -544850,7 +543928,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-cobertura-4-quartos-vila-olimpia-zona-sul-sao-paulo-sp-200m2-id-2923128110/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-cobertura-4-quartos-com-ar-condicionado-vila-olimpia-zona-sul-sao-paulo-sp-200m2-id-2923128110/"
  },
  "zap:venda:2923128193": {
   "address": "Rua Balthazar da Veiga 609",
@@ -544966,7 +544044,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-4-quartos-com-salao-de-festas-vila-nova-conceicao-zona-sul-sao-paulo-sp-380m2-id-2923128329/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-4-quartos-com-vista-panoramica-vila-nova-conceicao-zona-sul-sao-paulo-sp-380m2-id-2923128329/"
  },
  "zap:venda:2923128354": {
   "address": "Rua Clodomiro Amazonas 1338",
@@ -545053,7 +544131,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-espaco-gourmet-vila-nova-conceicao-zona-sul-sao-paulo-sp-256m2-id-2923128499/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-armario-de-cozinha-vila-nova-conceicao-zona-sul-sao-paulo-sp-256m2-id-2923128499/"
  },
  "zap:venda:2923128588": {
   "address": "Rua Professor Artur Ramos 239",
@@ -545111,7 +544189,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-118m2-id-2923128648/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-elevador-itaim-bibi-zona-sul-sao-paulo-sp-118m2-id-2923128648/"
  },
  "zap:venda:2923128711": {
   "address": "Rua Itacema 85",
@@ -545256,7 +544334,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-147m2-id-2923128857/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-ar-condicionado-itaim-bibi-zona-sul-sao-paulo-sp-147m2-id-2923128857/"
  },
  "zap:venda:2923128869": {
   "address": "Rua Pedroso Alvarenga 372",
@@ -545691,7 +544769,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-elevador-itaim-bibi-zona-sul-sao-paulo-sp-103m2-id-2923129367/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-armario-de-cozinha-itaim-bibi-zona-sul-sao-paulo-sp-103m2-id-2923129367/"
  },
  "zap:venda:2923129391": {
   "address": "Rua Bueno Brandão 403",
@@ -546058,10 +545136,10 @@
   "geo_approx": true,
   "id": "2923130099",
   "lat": -23.596,
-  "lon": -46.672,
+  "lon": -46.671,
   "neighborhood": "Vila Nova Conceição",
   "occupied": null,
-  "parking": 4,
+  "parking": 3,
   "pool": "predio",
   "price": 3800000.0,
   "rounds": null,
@@ -546097,7 +545175,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-4-quartos-com-playground-itaim-bibi-zona-sul-sao-paulo-sp-130m2-id-2923130142/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-4-quartos-com-salao-de-festas-itaim-bibi-zona-sul-sao-paulo-sp-130m2-id-2923130142/"
  },
  "zap:venda:2923130279": {
   "address": "Rua João Cachoeira 272",
@@ -546764,7 +545842,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-elevador-itaim-bibi-zona-sul-sao-paulo-sp-105m2-id-2923131637/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-escritorio-itaim-bibi-zona-sul-sao-paulo-sp-105m2-id-2923131637/"
  },
  "zap:venda:2923131716": {
   "address": "Avenida Presidente Juscelino Kubitschek 1545",
@@ -546904,7 +545982,7 @@
   "occupied": null,
   "parking": 2,
   "pool": null,
-  "price": 2277000.0,
+  "price": 2300000.0,
   "rounds": null,
   "source": "zap",
   "title": "",
@@ -547228,7 +546306,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-salao-de-festas-itaim-bibi-zona-sul-sao-paulo-sp-119m2-id-2923132808/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-ar-condicionado-itaim-bibi-zona-sul-sao-paulo-sp-119m2-id-2923132808/"
  },
  "zap:venda:2923132812": {
   "address": "Rua Itacema 100",
@@ -547431,7 +546509,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-varanda-vila-uberabinha-zona-sul-sao-paulo-sp-146m2-id-2923133154/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-quadra-poliesportiva-vila-uberabinha-zona-sul-sao-paulo-sp-146m2-id-2923133154/"
  },
  "zap:venda:2923133234": {
   "address": "Rua Araguari 578",
@@ -547460,7 +546538,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-armario-de-cozinha-moema-zona-sul-sao-paulo-sp-110m2-id-2923133234/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-moema-zona-sul-sao-paulo-sp-110m2-id-2923133234/"
  },
  "zap:venda:2923133269": {
   "address": "Rua Iguatemi 64",
@@ -547982,7 +547060,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-185m2-id-2923134178/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-infraestrutura-internet-itaim-bibi-zona-sul-sao-paulo-sp-185m2-id-2923134178/"
  },
  "zap:venda:2923134362": {
   "address": "Rua Bueno Brandão 435",
@@ -548446,7 +547524,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-moema-zona-sul-sao-paulo-sp-197m2-id-2923135297/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-armario-de-cozinha-moema-zona-sul-sao-paulo-sp-197m2-id-2923135297/"
  },
  "zap:venda:2923135324": {
   "address": "Rua Pedroso Alvarenga",
@@ -548881,7 +547959,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-ar-condicionado-itaim-bibi-zona-sul-sao-paulo-sp-193m2-id-2923136676/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-armario-de-cozinha-itaim-bibi-zona-sul-sao-paulo-sp-193m2-id-2923136676/"
  },
  "zap:venda:2923136865": {
   "address": "Rua Leopoldo Couto Magalhães Júnior 1098",
@@ -576083,7 +575161,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-226m2-id-2923806336/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-armario-de-cozinha-itaim-bibi-zona-sul-sao-paulo-sp-226m2-id-2923806336/"
  },
  "zap:venda:2923806440": {
   "address": "Rua Brasília",
@@ -578345,7 +577423,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-armario-de-cozinha-itaim-bibi-zona-sul-sao-paulo-sp-110m2-id-2923871849/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-varanda-itaim-bibi-zona-sul-sao-paulo-sp-110m2-id-2923871849/"
  },
  "zap:venda:2923871938": {
   "address": "Rua Bueno Brandão 403",
@@ -578403,7 +577481,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-135m2-id-2923873042/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-elevador-itaim-bibi-zona-sul-sao-paulo-sp-135m2-id-2923873042/"
  },
  "zap:venda:2923873634": {
   "address": "Rua Jorge Coelho 157",
@@ -578432,7 +577510,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-114m2-id-2923873634/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-ar-condicionado-itaim-bibi-zona-sul-sao-paulo-sp-114m2-id-2923873634/"
  },
  "zap:venda:2923878652": {
   "address": "Rua Araguari 294",
@@ -579273,7 +578351,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-152m2-id-2923927651/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-ar-condicionado-itaim-bibi-zona-sul-sao-paulo-sp-152m2-id-2923927651/"
  },
  "zap:venda:2923929146": {
   "address": "Rua Jacurici 166",
@@ -579291,7 +578369,7 @@
   "free_view": null,
   "geo_approx": true,
   "id": "2923929146",
-  "lat": -23.585,
+  "lat": -23.584,
   "lon": -46.686,
   "neighborhood": "Itaim Bibi",
   "occupied": null,
@@ -595503,7 +594581,7 @@
   "geo_approx": true,
   "id": "2923964283",
   "lat": -23.584,
-  "lon": -46.678,
+  "lon": -46.679,
   "neighborhood": "Jardim Europa",
   "occupied": null,
   "parking": 1,
@@ -595792,8 +594870,8 @@
   "free_view": null,
   "geo_approx": true,
   "id": "2923964461",
-  "lat": -23.599,
-  "lon": -46.663,
+  "lat": -23.6,
+  "lon": -46.664,
   "neighborhood": "Vila Uberabinha",
   "occupied": null,
   "parking": 3,
@@ -607247,8 +606325,8 @@
   "free_view": null,
   "geo_approx": true,
   "id": "2924001045",
-  "lat": -23.602,
-  "lon": -46.671,
+  "lat": -23.601,
+  "lon": -46.67,
   "neighborhood": "Vila Uberabinha",
   "occupied": null,
   "parking": 1,
@@ -630273,8 +629351,8 @@
   "free_view": null,
   "geo_approx": true,
   "id": "2924511820",
-  "lat": -23.580155,
-  "lon": -46.673777,
+  "lat": -23.580471,
+  "lon": -46.674344,
   "neighborhood": "Itaim Bibi",
   "occupied": null,
   "parking": 1,
@@ -630284,7 +629362,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-160m2-id-2924511820/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-ar-condicionado-itaim-bibi-zona-sul-sao-paulo-sp-160m2-id-2924511820/"
  },
  "zap:venda:2924515248": {
   "address": "Rua Urimonduba 130",
@@ -630373,6 +629451,35 @@
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-churrasqueira-itaim-bibi-zona-sul-sao-paulo-sp-185m2-id-2924516415/"
  },
+ "zap:venda:2924517195": {
+  "address": "Rua Jesuíno Arruda 583",
+  "air_conditioning": true,
+  "appraisal": null,
+  "area": 194.0,
+  "auction_kind": null,
+  "bbq": null,
+  "bedrooms": 3,
+  "business": "venda",
+  "condo": 4570.0,
+  "extra": "",
+  "financing": null,
+  "floor": null,
+  "free_view": null,
+  "geo_approx": false,
+  "id": "2924517195",
+  "lat": -23.582677,
+  "lon": -46.675973,
+  "neighborhood": "Itaim Bibi",
+  "occupied": null,
+  "parking": 2,
+  "pool": null,
+  "price": 3990000.0,
+  "rounds": null,
+  "source": "zap",
+  "title": "",
+  "total_monthly": null,
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-ar-condicionado-itaim-bibi-zona-sul-sao-paulo-sp-194m2-id-2924517195/"
+ },
  "zap:venda:2924522754": {
   "address": "Rua Antônio Felício",
   "air_conditioning": null,
@@ -630389,7 +629496,7 @@
   "free_view": null,
   "geo_approx": true,
   "id": "2924522754",
-  "lat": -23.579,
+  "lat": -23.578,
   "lon": -46.674,
   "neighborhood": "Itaim Bibi",
   "occupied": null,
@@ -630679,8 +629786,8 @@
   "free_view": null,
   "geo_approx": true,
   "id": "2924527084",
-  "lat": -23.588,
-  "lon": -46.67,
+  "lat": -23.589,
+  "lon": -46.668,
   "neighborhood": "Vila Nova Conceição",
   "occupied": null,
   "parking": 1,
@@ -635232,8 +634339,8 @@
   "free_view": null,
   "geo_approx": true,
   "id": "2924583803",
-  "lat": -23.601,
-  "lon": -46.67,
+  "lat": -23.603,
+  "lon": -46.671,
   "neighborhood": "Vila Uberabinha",
   "occupied": null,
   "parking": 3,
@@ -636740,8 +635847,8 @@
   "free_view": null,
   "geo_approx": false,
   "id": "2924632167",
-  "lat": -23.59534,
-  "lon": -46.676674,
+  "lat": -23.594936,
+  "lon": -46.676976,
   "neighborhood": "Vila Nova Conceição",
   "occupied": null,
   "parking": 1,
@@ -637679,7 +636786,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-armario-de-cozinha-itaim-bibi-zona-sul-sao-paulo-sp-110m2-id-2924663897/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-110m2-id-2924663897/"
  },
  "zap:venda:2924673028": {
   "address": "Rua Doutor Renato Paes de Barros 207",
@@ -643439,8 +642546,8 @@
   "free_view": null,
   "geo_approx": true,
   "id": "2924773819",
-  "lat": -23.59316,
-  "lon": -46.676214,
+  "lat": -23.592962,
+  "lon": -46.674872,
   "neighborhood": "Vila Nova Conceição",
   "occupied": null,
   "parking": 2,
@@ -649500,8 +648607,8 @@
   "free_view": null,
   "geo_approx": true,
   "id": "2924926761",
-  "lat": -23.581,
-  "lon": -46.681,
+  "lat": -23.58,
+  "lon": -46.682,
   "neighborhood": "Jardim Europa",
   "occupied": null,
   "parking": 2,
@@ -651948,6 +651055,151 @@
   "title": "",
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-4-quartos-mobiliado-itaim-bibi-zona-sul-sao-paulo-sp-130m2-id-2924963699/"
+ },
+ "zap:venda:2924971117": {
+  "address": "Avenida Hélio Pellegrino 648",
+  "air_conditioning": null,
+  "appraisal": null,
+  "area": 358.0,
+  "auction_kind": null,
+  "bbq": null,
+  "bedrooms": 4,
+  "business": "venda",
+  "condo": 6990.0,
+  "extra": "",
+  "financing": null,
+  "floor": null,
+  "free_view": null,
+  "geo_approx": false,
+  "id": "2924971117",
+  "lat": -23.598375,
+  "lon": -46.671326,
+  "neighborhood": "Vila Nova Conceição",
+  "occupied": null,
+  "parking": 4,
+  "pool": "predio",
+  "price": 15500000.0,
+  "rounds": null,
+  "source": "zap",
+  "title": "",
+  "total_monthly": null,
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-4-quartos-com-piscina-vila-nova-conceicao-zona-sul-sao-paulo-sp-358m2-id-2924971117/"
+ },
+ "zap:venda:2924972649": {
+  "address": "Rua João Lourenço 713",
+  "air_conditioning": true,
+  "appraisal": null,
+  "area": 161.0,
+  "auction_kind": null,
+  "bbq": null,
+  "bedrooms": 3,
+  "business": "venda",
+  "condo": 2800.0,
+  "extra": "",
+  "financing": null,
+  "floor": null,
+  "free_view": null,
+  "geo_approx": false,
+  "id": "2924972649",
+  "lat": -23.589531,
+  "lon": -46.671092,
+  "neighborhood": "Vila Nova Conceição",
+  "occupied": null,
+  "parking": 3,
+  "pool": "predio",
+  "price": 3250000.0,
+  "rounds": null,
+  "source": "zap",
+  "title": "",
+  "total_monthly": null,
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-piscina-vila-nova-conceicao-zona-sul-sao-paulo-sp-161m2-id-2924972649/"
+ },
+ "zap:venda:2924975820": {
+  "address": "Rua Iaiá 112",
+  "air_conditioning": null,
+  "appraisal": null,
+  "area": 105.0,
+  "auction_kind": null,
+  "bbq": null,
+  "bedrooms": 3,
+  "business": "venda",
+  "condo": 1850.0,
+  "extra": "",
+  "financing": null,
+  "floor": null,
+  "free_view": null,
+  "geo_approx": false,
+  "id": "2924975820",
+  "lat": -23.586554,
+  "lon": -46.678247,
+  "neighborhood": "Itaim Bibi",
+  "occupied": null,
+  "parking": 1,
+  "pool": null,
+  "price": 2200000.0,
+  "rounds": null,
+  "source": "zap",
+  "title": "",
+  "total_monthly": null,
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-academia-itaim-bibi-zona-sul-sao-paulo-sp-105m2-id-2924975820/"
+ },
+ "zap:venda:2924976014": {
+  "address": "Rua Ministro Jesuíno Cardoso 148",
+  "air_conditioning": null,
+  "appraisal": null,
+  "area": 140.0,
+  "auction_kind": null,
+  "bbq": null,
+  "bedrooms": 1,
+  "business": "venda",
+  "condo": 2175.0,
+  "extra": "",
+  "financing": null,
+  "floor": null,
+  "free_view": null,
+  "geo_approx": false,
+  "id": "2924976014",
+  "lat": -23.591748,
+  "lon": -46.679257,
+  "neighborhood": "Vila Nova Conceição",
+  "occupied": null,
+  "parking": 2,
+  "pool": null,
+  "price": 1900000.0,
+  "rounds": null,
+  "source": "zap",
+  "title": "",
+  "total_monthly": null,
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-1-quarto-com-spa-com-hidromassagem-vila-nova-conceicao-zona-sul-sao-paulo-sp-140m2-id-2924976014/"
+ },
+ "zap:venda:2924976499": {
+  "address": "Rua Leopoldo Couto Magalhães Júnior 1344",
+  "air_conditioning": true,
+  "appraisal": null,
+  "area": 208.0,
+  "auction_kind": null,
+  "bbq": "predio",
+  "bedrooms": 4,
+  "business": "venda",
+  "condo": 8791.0,
+  "extra": "",
+  "financing": null,
+  "floor": null,
+  "free_view": null,
+  "geo_approx": false,
+  "id": "2924976499",
+  "lat": -23.58938,
+  "lon": -46.68561,
+  "neighborhood": "Itaim Bibi",
+  "occupied": null,
+  "parking": 4,
+  "pool": null,
+  "price": 8800000.0,
+  "rounds": null,
+  "source": "zap",
+  "title": "",
+  "total_monthly": null,
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-4-quartos-com-churrasqueira-itaim-bibi-zona-sul-sao-paulo-sp-208m2-id-2924976499/"
  },
  "zap:venda:48148890": {
   "address": "",
