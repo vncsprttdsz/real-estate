@@ -1778,13 +1778,13 @@
     "price": 6000001
    },
    "venda|Itaim Bibi": {
-    "n": 1477,
-    "ppm2": 19350.65,
+    "n": 1478,
+    "ppm2": 19356.7,
     "price": 3000000
    },
    "aluguel|Outros na área": {
-    "n": 162,
-    "ppm2": 139.7,
+    "n": 161,
+    "ppm2": 139.4,
     "price": 25000
    },
    "aluguel|Vila Nova Conceição": {
@@ -1798,9 +1798,9 @@
     "price": 3191000
    },
    "venda|Vila Nova Conceição": {
-    "n": 1244,
+    "n": 1242,
     "ppm2": 30000.0,
-    "price": 5312550
+    "price": 5300050
    }
   }
  }
