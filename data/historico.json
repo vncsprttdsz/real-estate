@@ -1855,8 +1855,8 @@
   "rent_basis": "total",
   "groups": {
    "aluguel|Vila Uberabinha": {
-    "n": 289,
-    "ppm2": 120.79,
+    "n": 288,
+    "ppm2": 120.99,
     "price": 18000
    },
    "aluguel|Vila Nova Conceição": {
@@ -1880,14 +1880,14 @@
     "price": 3000000
    },
    "venda|Vila Uberabinha": {
-    "n": 1017,
-    "ppm2": 17410.71,
+    "n": 1015,
+    "ppm2": 17412.35,
     "price": 3200000
    },
    "venda|Vila Nova Conceição": {
-    "n": 1281,
-    "ppm2": 30379.75,
-    "price": 5425000
+    "n": 1289,
+    "ppm2": 30463.58,
+    "price": 5467700
    },
    "aluguel|Outros na área": {
     "n": 160,
