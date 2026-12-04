@@ -7,7 +7,7 @@
   "ano": 2026,
   "linhas_total": 174689,
   "linhas_escopo": 4115,
-  "ativo": true
+  "ativo": false
  },
  "https://prefeitura.sp.gov.br/cidade/secretarias/upload/fazenda/arquivos/itbi/GUIAS DE ITBI PAGAS %2828012026%29 XLS.xlsx": {
   "url": "https://prefeitura.sp.gov.br/cidade/secretarias/upload/fazenda/arquivos/itbi/GUIAS DE ITBI PAGAS %2828012026%29 XLS.xlsx",
@@ -37,5 +37,15 @@
   "ano": 2023,
   "linhas_total": 175459,
   "linhas_escopo": 4165
+ },
+ "https://prefeitura.sp.gov.br/cidade/secretarias/upload/fazenda/arquivos/itbi/GUIAS%20DE%20ITBI%20PAGAS%20%2826112026%29.xlsx": {
+  "url": "https://prefeitura.sp.gov.br/cidade/secretarias/upload/fazenda/arquivos/itbi/GUIAS%20DE%20ITBI%20PAGAS%20%2826112026%29.xlsx",
+  "bytes": 39896807,
+  "sha256": "50c62f751d6fba65e0d49633a8f6237a01b4138c79fc87a601eabbf6f7b4b95f",
+  "baixado_em": "2026-12-04T21:39:30+00:00",
+  "ano": 2026,
+  "linhas_total": 195294,
+  "linhas_escopo": 4572,
+  "ativo": true
  }
 }
