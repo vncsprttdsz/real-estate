@@ -2090,8 +2090,8 @@
     "price": 23000
    },
    "aluguel|Itaim Bibi": {
-    "n": 506,
-    "ppm2": 123.27,
+    "n": 507,
+    "ppm2": 123.33,
     "price": 16000
    },
    "venda|Outros na área": {
@@ -2100,9 +2100,9 @@
     "price": 6190000
    },
    "venda|Itaim Bibi": {
-    "n": 1406,
-    "ppm2": 19729.52,
-    "price": 3130000
+    "n": 1408,
+    "ppm2": 19751.78,
+    "price": 3140000
    },
    "venda|Vila Uberabinha": {
     "n": 1087,
@@ -2120,8 +2120,8 @@
     "price": 17900
    },
    "aluguel|Outros na área": {
-    "n": 161,
-    "ppm2": 142.81,
+    "n": 160,
+    "ppm2": 141.59,
     "price": 25000
    }
   }
