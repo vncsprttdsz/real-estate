@@ -2177,14 +2177,14 @@
   "rent_basis": "total",
   "groups": {
    "venda|Vila Uberabinha": {
-    "n": 1036,
-    "ppm2": 17225.97,
+    "n": 1035,
+    "ppm2": 17222.22,
     "price": 3200000
    },
    "venda|Outros na área": {
-    "n": 901,
-    "ppm2": 28925.23,
-    "price": 6200000
+    "n": 899,
+    "ppm2": 29044.12,
+    "price": 6237000
    },
    "venda|Itaim Bibi": {
     "n": 1358,
@@ -2192,8 +2192,8 @@
     "price": 3164820
    },
    "venda|Vila Nova Conceição": {
-    "n": 1219,
-    "ppm2": 30917.87,
+    "n": 1216,
+    "ppm2": 30965.26,
     "price": 5500000
    },
    "aluguel|Vila Uberabinha": {
@@ -2212,8 +2212,8 @@
     "price": 23000
    },
    "aluguel|Itaim Bibi": {
-    "n": 504,
-    "ppm2": 124.1,
+    "n": 503,
+    "ppm2": 124.35,
     "price": 16000
    }
   }
