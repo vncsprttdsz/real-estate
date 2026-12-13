@@ -2407,12 +2407,12 @@
   "rent_basis": "total",
   "groups": {
    "venda|Outros na área": {
-    "n": 952,
-    "ppm2": 28669.76,
-    "price": 6058666
+    "n": 953,
+    "ppm2": 28602.15,
+    "price": 6050000
    },
    "venda|Itaim Bibi": {
-    "n": 1376,
+    "n": 1378,
     "ppm2": 19705.23,
     "price": 3115000
    },
@@ -2432,8 +2432,8 @@
     "price": 25000
    },
    "aluguel|Vila Nova Conceição": {
-    "n": 574,
-    "ppm2": 161.0,
+    "n": 575,
+    "ppm2": 160.45,
     "price": 23000
    },
    "aluguel|Itaim Bibi": {
