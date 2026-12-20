@@ -1,7 +1,7 @@
 {
  "fonte": "Boletim Focus (BCB), mediana das projeções anuais",
  "atualizado": "2026-12-20T00:35:24+00:00",
- "erro": null,
+ "erro": "IPCA: Expecting value: line 1 column 1 (char 0)",
  "selic": {
   "data": "2026-12-11",
   "anos": {
