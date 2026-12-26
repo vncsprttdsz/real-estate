@@ -3389,7 +3389,7 @@
   "rounds": null,
   "source": "quintoandar",
   "title": "Apartamento em Moema",
-  "total_monthly": 18815.0,
+  "total_monthly": 20778.0,
   "url": "https://www.quintoandar.com.br/imovel/894912762"
  },
  "quintoandar:aluguel:894926383": {
@@ -8522,7 +8522,7 @@
   "rounds": null,
   "source": "quintoandar",
   "title": "Apartamento em Vila Uberabinha",
-  "total_monthly": 27409.0,
+  "total_monthly": 28271.0,
   "url": "https://www.quintoandar.com.br/imovel/895839651"
  },
  "quintoandar:aluguel:895841022": {
@@ -141941,8 +141941,8 @@
   "free_view": null,
   "geo_approx": true,
   "id": "2909997627",
-  "lat": -23.58,
-  "lon": -46.68,
+  "lat": -23.584,
+  "lon": -46.678,
   "neighborhood": "Jardim Europa",
   "occupied": null,
   "parking": 0,
@@ -167240,7 +167240,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": 9939.0,
-  "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-2-quartos-com-armario-de-cozinha-itaim-bibi-zona-sul-sao-paulo-sp-101m2-id-2923168092/"
+  "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-2-quartos-com-salao-de-festas-itaim-bibi-zona-sul-sao-paulo-sp-101m2-id-2923168092/"
  },
  "zap:aluguel:2923171538": {
   "address": "Rua Inhambú 1325",
@@ -206118,7 +206118,7 @@
   "free_view": null,
   "geo_approx": true,
   "id": "2926126205",
-  "lat": -23.583,
+  "lat": -23.582,
   "lon": -46.672,
   "neighborhood": "Itaim Bibi",
   "occupied": null,
@@ -219255,8 +219255,8 @@
   "free_view": null,
   "geo_approx": true,
   "id": "2927622398",
-  "lat": -23.587,
-  "lon": -46.683,
+  "lat": -23.585,
+  "lon": -46.684,
   "neighborhood": "Itaim Bibi",
   "occupied": null,
   "parking": 3,
@@ -220676,8 +220676,8 @@
   "free_view": null,
   "geo_approx": true,
   "id": "2927625601",
-  "lat": -23.591,
-  "lon": -46.675,
+  "lat": -23.595,
+  "lon": -46.674,
   "neighborhood": "Vila Nova Conceição",
   "occupied": null,
   "parking": 2,
@@ -273409,7 +273409,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-moema-zona-sul-sao-paulo-sp-114m2-id-2918626472/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-zelador-moema-zona-sul-sao-paulo-sp-114m2-id-2918626472/"
  },
  "zap:venda:2918691358": {
   "address": "Rua Periquito",
@@ -374590,7 +374590,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-131m2-id-2924689339/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-salao-de-festas-itaim-bibi-zona-sul-sao-paulo-sp-131m2-id-2924689339/"
  },
  "zap:venda:2924695380": {
   "address": "Rua João Lourenço 109",
@@ -531440,8 +531440,8 @@
   "free_view": null,
   "geo_approx": false,
   "id": "2927626088",
-  "lat": -23.582156,
-  "lon": -46.675913,
+  "lat": -23.582381,
+  "lon": -46.674993,
   "neighborhood": "Itaim Bibi",
   "occupied": null,
   "parking": 2,
@@ -531654,7 +531654,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-salao-de-jogos-itaim-bibi-zona-sul-sao-paulo-sp-150m2-id-2927626770/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-cozinha-americana-itaim-bibi-zona-sul-sao-paulo-sp-150m2-id-2927626770/"
  },
  "zap:venda:2927626772": {
   "address": "Rua Tapinas 113",
@@ -532774,8 +532774,8 @@
   "free_view": null,
   "geo_approx": true,
   "id": "2927627815",
-  "lat": -23.593,
-  "lon": -46.628,
+  "lat": -23.464,
+  "lon": -46.603,
   "neighborhood": "Itaim Bibi",
   "occupied": null,
   "parking": 0,
@@ -533510,7 +533510,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-itaim-bibi-zona-sul-sao-paulo-sp-135m2-id-2927628338/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-salao-de-jogos-itaim-bibi-zona-sul-sao-paulo-sp-135m2-id-2927628338/"
  },
  "zap:venda:2927628339": {
   "address": "Rua Itacema 65",
@@ -559019,7 +559019,7 @@
   "free_view": null,
   "geo_approx": true,
   "id": "2927795068",
-  "lat": -23.583,
+  "lat": -23.582,
   "lon": -46.672,
   "neighborhood": "Itaim Bibi",
   "occupied": null,
@@ -559465,7 +559465,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-despensa-itaim-bibi-zona-sul-sao-paulo-sp-143m2-id-2927808724/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-spa-com-hidromassagem-itaim-bibi-zona-sul-sao-paulo-sp-143m2-id-2927808724/"
  },
  "zap:venda:2927809126": {
   "address": "Rua Pintassilgo 210",
@@ -586888,8 +586888,8 @@
   "free_view": null,
   "geo_approx": true,
   "id": "2928463748",
-  "lat": -23.58,
-  "lon": -46.68,
+  "lat": -23.584,
+  "lon": -46.678,
   "neighborhood": "Jardim Europa",
   "occupied": null,
   "parking": 0,
@@ -587566,7 +587566,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-itaim-bibi-zona-sul-sao-paulo-sp-180m2-id-2928482946/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-playground-itaim-bibi-zona-sul-sao-paulo-sp-180m2-id-2928482946/"
  },
  "zap:venda:2928483030": {
   "address": "Rua Silva Correia 125",
@@ -600646,6 +600646,35 @@
   "title": "",
   "total_monthly": null,
   "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-piscina-itaim-bibi-zona-sul-sao-paulo-sp-304m2-id-2928997322/"
+ },
+ "zap:venda:2929009729": {
+  "address": "Rua Pintassilgo 59",
+  "air_conditioning": null,
+  "appraisal": null,
+  "area": 100.0,
+  "auction_kind": null,
+  "bbq": "predio",
+  "bedrooms": 3,
+  "business": "venda",
+  "condo": 1300.0,
+  "extra": "",
+  "financing": null,
+  "floor": null,
+  "free_view": null,
+  "geo_approx": false,
+  "id": "2929009729",
+  "lat": -23.60085,
+  "lon": -46.670656,
+  "neighborhood": "Vila Uberabinha",
+  "occupied": null,
+  "parking": 1,
+  "pool": "predio",
+  "price": 1280000.0,
+  "rounds": null,
+  "source": "zap",
+  "title": "",
+  "total_monthly": null,
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-piscina-moema-zona-sul-sao-paulo-sp-100m2-id-2929009729/"
  },
  "zap:venda:53456927": {
   "address": "",
