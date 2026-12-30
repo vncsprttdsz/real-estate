@@ -3210,22 +3210,22 @@
    },
    "venda|Outros na área": {
     "n": 960,
-    "ppm2": 28774.47,
-    "price": 6029833
+    "ppm2": 28755.53,
+    "price": 6008666
    },
    "venda|Itaim Bibi": {
-    "n": 1540,
-    "ppm2": 18948.31,
+    "n": 1558,
+    "ppm2": 18936.06,
     "price": 3200000
    },
    "venda|Vila Uberabinha": {
-    "n": 1064,
-    "ppm2": 17081.64,
-    "price": 3107750
+    "n": 1067,
+    "ppm2": 17114.09,
+    "price": 3100000
    },
    "venda|Vila Nova Conceição": {
-    "n": 1234,
-    "ppm2": 27471.57,
+    "n": 1249,
+    "ppm2": 27487.92,
     "price": 5375000
    }
   }
