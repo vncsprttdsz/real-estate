@@ -3255,9 +3255,9 @@
     "price": 24000
    },
    "venda|Outros na área": {
-    "n": 950,
-    "ppm2": 28774.47,
-    "price": 6123500
+    "n": 952,
+    "ppm2": 28808.36,
+    "price": 6179000
    },
    "venda|Itaim Bibi": {
     "n": 1560,
@@ -3270,8 +3270,8 @@
     "price": 3165000
    },
    "venda|Vila Nova Conceição": {
-    "n": 1247,
-    "ppm2": 27522.94,
+    "n": 1249,
+    "ppm2": 27569.06,
     "price": 5390000
    }
   }
