@@ -128960,7 +128960,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": 63500.0,
-  "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-3-quartos-com-ar-condicionado-itaim-bibi-zona-sul-sao-paulo-sp-276m2-id-2919513568/"
+  "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-3-quartos-com-area-de-servico-itaim-bibi-zona-sul-sao-paulo-sp-276m2-id-2919513568/"
  },
  "zap:aluguel:2919520569": {
   "address": "Rua Bueno Brandão",
@@ -143924,7 +143924,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": 8534.0,
-  "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-3-quartos-com-jardim-itaim-bibi-zona-sul-sao-paulo-sp-187m2-id-2924296030/"
+  "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-3-quartos-com-playground-itaim-bibi-zona-sul-sao-paulo-sp-187m2-id-2924296030/"
  },
  "zap:aluguel:2924297384": {
   "address": "Rua Doutor Renato Paes de Barros",
@@ -162774,7 +162774,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": 30998.0,
-  "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-2-quartos-com-jardim-vila-nova-conceicao-zona-sul-sao-paulo-sp-140m2-id-2926319431/"
+  "url": "https://www.zapimoveis.com.br/imovel/aluguel-apartamento-2-quartos-vila-nova-conceicao-zona-sul-sao-paulo-sp-140m2-id-2926319431/"
  },
  "zap:aluguel:2926322921": {
   "address": "Rua Diogo Jácome 954",
@@ -181008,7 +181008,7 @@
   "lon": -46.675,
   "neighborhood": "Vila Nova Conceição",
   "occupied": null,
-  "parking": 0,
+  "parking": 2,
   "pool": "predio",
   "price": 18300.0,
   "rounds": null,
@@ -234752,7 +234752,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-acesso-24-horas-itaim-bibi-zona-sul-sao-paulo-sp-131m2-id-2921798947/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-salao-de-jogos-itaim-bibi-zona-sul-sao-paulo-sp-131m2-id-2921798947/"
  },
  "zap:venda:2921803599": {
   "address": "Avenida Juriti",
@@ -264959,8 +264959,8 @@
   "free_view": null,
   "geo_approx": true,
   "id": "2924298348",
-  "lat": -23.602,
-  "lon": -46.672,
+  "lat": -23.601,
+  "lon": -46.671,
   "neighborhood": "Vila Uberabinha",
   "occupied": null,
   "parking": 2,
@@ -318736,7 +318736,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-salao-de-jogos-jardim-europa-zona-oeste-sao-paulo-sp-133m2-id-2925914521/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-jardim-europa-zona-oeste-sao-paulo-sp-133m2-id-2925914521/"
  },
  "zap:venda:2925914630": {
   "address": "Rua Viradouro",
@@ -345039,7 +345039,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-com-ar-condicionado-itaim-bibi-zona-sul-sao-paulo-sp-162m2-id-2926646338/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-2-quartos-itaim-bibi-zona-sul-sao-paulo-sp-162m2-id-2926646338/"
  },
  "zap:venda:2926647523": {
   "address": "Rua Doutor Renato Paes de Barros 56",
@@ -345068,7 +345068,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-ar-condicionado-itaim-bibi-zona-sul-sao-paulo-sp-138m2-id-2926647523/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-jardim-itaim-bibi-zona-sul-sao-paulo-sp-138m2-id-2926647523/"
  },
  "zap:venda:2926648626": {
   "address": "Rua Araguari 646",
@@ -345126,7 +345126,7 @@
   "source": "zap",
   "title": "",
   "total_monthly": null,
-  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-com-salao-de-festas-itaim-bibi-zona-sul-sao-paulo-sp-101m2-id-2926648825/"
+  "url": "https://www.zapimoveis.com.br/imovel/venda-apartamento-3-quartos-itaim-bibi-zona-sul-sao-paulo-sp-101m2-id-2926648825/"
  },
  "zap:venda:2926649237": {
   "address": "Rua Bandeira Paulista 600",
@@ -474165,7 +474165,7 @@
   "free_view": null,
   "geo_approx": true,
   "id": "2929625767",
-  "lat": -23.582,
+  "lat": -23.583,
   "lon": -46.672,
   "neighborhood": "Itaim Bibi",
   "occupied": null,
